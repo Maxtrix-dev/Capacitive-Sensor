@@ -1412,6 +1412,18 @@
 		)
 	)
 	(rectangle
+		(start 226.06 50.8)
+		(end 280.67 73.66)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "25518963-b582-4c1a-ab89-88d26f7c4c6c")
+	)
+	(rectangle
 		(start 226.06 134.62)
 		(end 281.94 154.94)
 		(stroke
@@ -1544,10 +1556,6 @@
 		(uuid "412d4b38-6faf-4615-9f78-2402671c9f72")
 	)
 	(no_connect
-		(at 113.03 71.12)
-		(uuid "4bfb096b-b785-48b6-a2c6-a1e3d3fe1386")
-	)
-	(no_connect
 		(at 90.17 106.68)
 		(uuid "582fc798-ec9d-4a1a-b0e0-59a9c163242d")
 	)
@@ -1602,10 +1610,6 @@
 	(no_connect
 		(at 90.17 114.3)
 		(uuid "c082064d-5097-4df4-b92a-f2b402b74c58")
-	)
-	(no_connect
-		(at 120.65 71.12)
-		(uuid "d49fd4a6-cdcb-46ab-a606-77593f26b25b")
 	)
 	(no_connect
 		(at 90.17 109.22)
@@ -1682,6 +1686,16 @@
 			(type default)
 		)
 		(uuid "21bf18e1-8567-4b6d-bc3e-e4e350d09ac9")
+	)
+	(bus
+		(pts
+			(xy 247.65 59.69) (xy 256.54 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29f8aed6-d1d2-4614-8045-2ede7557bbfc")
 	)
 	(wire
 		(pts
@@ -1983,6 +1997,16 @@
 		)
 		(uuid "26e30c8f-648b-4c84-a767-d762c50864c9")
 	)
+	(label "Touch.ADC1"
+		(at 120.65 71.12 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2dc1da45-ecfa-49ff-ac6f-cd0a7886600d")
+	)
 	(label "MCU_I2C.SDA"
 		(at 238.76 151.13 180)
 		(effects
@@ -2022,16 +2046,6 @@
 			(justify left bottom)
 		)
 		(uuid "68e89308-2a9a-4068-8d5b-c7751c54d649")
-	)
-	(label "MCU_LED.EN"
-		(at 90.17 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8201f10a-3c4a-46cc-b1df-68500b588e19")
 	)
 	(label "MCU_I2C.SDA"
 		(at 138.43 93.98 0)
@@ -2073,7 +2087,7 @@
 		)
 		(uuid "9f09b3a4-029e-414d-bd39-a0ed47596f05")
 	)
-	(label "Spiral.C"
+	(label "Touch.TOUCH"
 		(at 115.57 71.12 90)
 		(effects
 			(font
@@ -2113,6 +2127,16 @@
 		)
 		(uuid "c9af36de-2210-48fa-8bb3-54b3e1c73b9c")
 	)
+	(label "LED_CTRL.LED_CTRL"
+		(at 229.87 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0cfe958-1943-412d-ae54-88c27f77bc7d")
+	)
 	(label "SIGNAL.DP"
 		(at 138.43 83.82 0)
 		(effects
@@ -2122,6 +2146,26 @@
 			(justify left bottom)
 		)
 		(uuid "e8fdcc62-65ff-43f9-b6ca-a466a840ad4b")
+	)
+	(label "Touch.LEDC"
+		(at 113.03 71.12 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9a5bd1c-20fd-49cb-b7d8-96a6f760a09c")
+	)
+	(label "LED_CTRL.LED_CTRL"
+		(at 90.17 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fd6e17fe-1b43-4fe9-91d9-d633eb9d13d5")
 	)
 	(hierarchical_label "SIGNAL{SIGNAL}"
 		(shape input)
@@ -2134,7 +2178,7 @@
 		)
 		(uuid "132af848-ab1e-4c73-aa59-d95ba4620c33")
 	)
-	(hierarchical_label "Spiral{Spiral}"
+	(hierarchical_label "Touch{TOUCH}"
 		(shape input)
 		(at 264.16 160.02 0)
 		(effects
@@ -2155,6 +2199,17 @@
 			(justify left)
 		)
 		(uuid "4da281bd-b9c7-4765-a407-d624f4fc5d2b")
+	)
+	(hierarchical_label "LED_CTRL{LED_CTRL}"
+		(shape input)
+		(at 256.54 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "509a0235-1b0c-42e0-b772-714b988b199f")
 	)
 	(hierarchical_label "MCU_I2C{I2C}"
 		(shape output)
@@ -3291,6 +3346,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 229.87 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9940a9e8-f7b4-40a6-b582-08d0251850ae")
+		(property "Reference" "#PWR0114"
+			(at 229.87 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 229.87 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 229.87 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dd4ff5b-ab8f-48d9-a631-700dc9d5cc91")
+		)
+		(instances
+			(project "vanoce"
+				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/ef23a1b0-316e-4a06-9149-0345e3f224e9"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EasyEDA:ESP32-S3-WROOM-1U-N16")
 		(at 114.3 99.06 180)
 		(unit 1)
@@ -3599,6 +3732,88 @@
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/ef23a1b0-316e-4a06-9149-0345e3f224e9"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 229.87 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9714121-10e7-4019-a033-69a89513b0a6")
+		(property "Reference" "R24"
+			(at 232.41 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 232.41 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 228.092 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 229.87 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5fb6b57b-1f42-40a1-a73d-18d2e28ac30e")
+		)
+		(pin "1"
+			(uuid "8ddbf427-bb4b-42e0-b8fa-c4854659943a")
+		)
+		(instances
+			(project "vanoce"
+				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/ef23a1b0-316e-4a06-9149-0345e3f224e9"
+					(reference "R24")
 					(unit 1)
 				)
 			)

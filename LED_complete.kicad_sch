@@ -1268,7 +1268,7 @@
 		(uuid "b32a5113-1ad4-4bb5-8038-565ac098bde8")
 	)
 	(junction
-		(at 54.61 20.32)
+		(at 54.61 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bcd4aa95-a00a-4af0-92c9-8136218af19c")
@@ -2301,6 +2301,16 @@
 		)
 		(uuid "505536e0-c6c2-4289-a7bb-93f933c7fb75")
 	)
+	(bus
+		(pts
+			(xy 255.27 54.61) (xy 262.89 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50fe4bfd-6017-4d08-b219-958d3fd4687c")
+	)
 	(wire
 		(pts
 			(xy 115.57 116.84) (xy 107.95 116.84)
@@ -2923,16 +2933,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 19.05) (xy 54.61 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8af95c41-4ebc-4d27-a9d1-39a34361bd9d")
-	)
-	(wire
-		(pts
 			(xy 93.98 60.96) (xy 101.6 60.96)
 		)
 		(stroke
@@ -3323,7 +3323,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 20.32) (xy 54.61 31.75)
+			(xy 54.61 19.05) (xy 54.61 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3663,7 +3663,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 20.32) (xy 54.61 20.32)
+			(xy 34.29 22.86) (xy 54.61 22.86)
 		)
 		(stroke
 			(width 0)
@@ -3883,7 +3883,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 20.32) (xy 16.51 20.32)
+			(xy 26.67 22.86) (xy 16.51 22.86)
 		)
 		(stroke
 			(width 0)
@@ -4113,7 +4113,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 20.32) (xy 16.51 31.75)
+			(xy 16.51 22.86) (xy 16.51 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4390,6 +4390,27 @@
 			(type default)
 		)
 		(uuid "fbcde93e-fd93-450f-a28d-d755c99244fc")
+	)
+	(label "LED_CTRL.LED_CTRL"
+		(at 36.83 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fd10bd00-d249-460c-bf4c-ae2a5b908cd2")
+	)
+	(hierarchical_label "LED_CTRL{LED_CTRL}"
+		(shape input)
+		(at 262.89 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "629f552a-19c9-4d00-a407-1b65e95d7d16")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -7226,7 +7247,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 30.48 20.32 90)
+		(at 30.48 22.86 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7237,16 +7258,6 @@
 		(fields_autoplaced yes)
 		(uuid "4fc7ef38-c923-4a04-b57b-6d8299123d4f")
 		(property "Reference" "C23"
-			(at 30.48 12.7 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100n"
 			(at 30.48 15.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7256,8 +7267,18 @@
 				)
 			)
 		)
+		(property "Value" "100n"
+			(at 30.48 17.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 34.29 19.3548 0)
+			(at 34.29 21.8948 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7268,7 +7289,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 20.32 0)
+			(at 30.48 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7279,7 +7300,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 30.48 20.32 0)
+			(at 30.48 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
