@@ -4464,7 +4464,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "004bee7c-d36b-4e99-937f-e6f853329138")
-		(property "Reference" "C45"
+		(property "Reference" "C39"
 			(at 170.18 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4528,7 +4528,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C45")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -4546,7 +4546,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "007f7369-6ae2-41be-bbb4-db2f80300417")
-		(property "Reference" "C29"
+		(property "Reference" "C27"
 			(at 105.41 182.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4610,7 +4610,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C29")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -4628,7 +4628,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00a64041-598d-4260-be23-0b5e92392976")
-		(property "Reference" "C28"
+		(property "Reference" "C19"
 			(at 49.53 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4692,7 +4692,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C28")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -4709,7 +4709,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0216ca54-477d-4892-81e8-44554b2c95bc")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR081"
 			(at 166.37 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -4769,7 +4769,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR078")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -4787,7 +4787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03e39bcd-9483-4c86-a122-8de8995d6f56")
-		(property "Reference" "C27"
+		(property "Reference" "C18"
 			(at 49.53 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4851,7 +4851,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C27")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -4869,7 +4869,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03f2aedf-24d1-460e-8602-7a7b768ed63d")
-		(property "Reference" "C31"
+		(property "Reference" "C25"
 			(at 105.41 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4933,7 +4933,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C31")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -4950,7 +4950,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "050f536e-e716-4e12-939d-401196c520d9")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR075"
 			(at 115.57 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5010,7 +5010,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR062")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -5028,7 +5028,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e971b36-1d13-469a-a34b-4545dee22f68")
-		(property "Reference" "C53"
+		(property "Reference" "C45"
 			(at 184.15 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5092,7 +5092,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C53")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -5109,7 +5109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0fd7fa0e-7c63-4e56-9cf1-8f3ec31e6226")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR088"
 			(at 175.26 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -5169,7 +5169,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR0111")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -5308,7 +5308,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15a24509-c13b-483c-9cde-a3ff807ada74")
-		(property "Reference" "LED7"
+		(property "Reference" "LED13"
 			(at 97.79 176.5299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5411,7 +5411,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED7")
+					(reference "LED13")
 					(unit 1)
 				)
 			)
@@ -5429,7 +5429,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1606bacc-89de-4836-a2fc-93b79aeea36c")
-		(property "Reference" "LED27"
+		(property "Reference" "LED21"
 			(at 163.83 22.8599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5532,7 +5532,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED27")
+					(reference "LED21")
 					(unit 1)
 				)
 			)
@@ -5549,7 +5549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "222488f7-24d4-44d2-a9ea-3506da43a6e6")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR089"
 			(at 179.07 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5609,7 +5609,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR065")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -5627,7 +5627,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "233ab381-df03-4125-b8ab-3457167fa99a")
-		(property "Reference" "C38"
+		(property "Reference" "C32"
 			(at 119.38 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5691,7 +5691,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C38")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -6071,7 +6071,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "308fc6fc-0ca1-427f-a535-7b127f77cdd4")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR059"
 			(at 45.72 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6131,7 +6131,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR054")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -6149,7 +6149,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30da9a8d-b027-4b63-83d4-4fa8dd5061e3")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR057"
 			(at 36.83 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6209,7 +6209,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR0107")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -6469,7 +6469,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31c8975a-b389-4d20-8380-f509808fe043")
-		(property "Reference" "LED21"
+		(property "Reference" "LED27"
 			(at 163.83 176.5299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6572,7 +6572,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED21")
+					(reference "LED27")
 					(unit 1)
 				)
 			)
@@ -6590,7 +6590,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "350310aa-2fef-4976-be12-f67db39bda05")
-		(property "Reference" "LED26"
+		(property "Reference" "LED22"
 			(at 163.83 48.2599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6693,7 +6693,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED26")
+					(reference "LED22")
 					(unit 1)
 				)
 			)
@@ -6711,7 +6711,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35d0f23c-f548-498d-a4bd-a1ed64bd9ee3")
-		(property "Reference" "LED23"
+		(property "Reference" "LED25"
 			(at 163.83 125.7299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6814,7 +6814,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED23")
+					(reference "LED25")
 					(unit 1)
 				)
 			)
@@ -6832,7 +6832,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35f7a21c-942d-4ac1-9e4b-e21771bfcf2c")
-		(property "Reference" "C50"
+		(property "Reference" "C42"
 			(at 182.88 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6896,7 +6896,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C50")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -7034,7 +7034,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "388c2966-7308-4263-aafa-78eb68a5f139")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR060"
 			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7094,7 +7094,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR055")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -7112,7 +7112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d9d44ff-17b7-4c4e-9ee4-29e5d6ae49bd")
-		(property "Reference" "C40"
+		(property "Reference" "C30"
 			(at 119.38 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7176,7 +7176,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C40")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -7314,7 +7314,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "407b2a7c-69dd-4977-8692-d0fcb5a79161")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR092"
 			(at 180.34 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7374,7 +7374,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR068")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -7392,7 +7392,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4301ed83-1ab4-4b67-a2be-a56ed2b6a892")
-		(property "Reference" "C37"
+		(property "Reference" "C33"
 			(at 119.38 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7456,7 +7456,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C37")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -7595,7 +7595,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48280013-5b6e-417c-ab5c-2e9cd3abf38d")
-		(property "Reference" "C57"
+		(property "Reference" "C48"
 			(at 240.03 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7659,7 +7659,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C57")
+					(reference "C48")
 					(unit 1)
 				)
 			)
@@ -7677,7 +7677,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a02edc6-cd6d-4798-bc84-5215cd3de39f")
-		(property "Reference" "C46"
+		(property "Reference" "C38"
 			(at 170.18 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7741,7 +7741,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C46")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -7758,7 +7758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a6ca778-9356-42b7-8be2-d62bb468ee12")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR061"
 			(at 45.72 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7818,7 +7818,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR056")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -7836,7 +7836,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fc7ef38-c923-4a04-b57b-6d8299123d4f")
-		(property "Reference" "C23"
+		(property "Reference" "C14"
 			(at 30.48 15.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7898,7 +7898,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C23")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -7915,7 +7915,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "598859cb-b7ac-4b1b-aff0-945d72ccc6e7")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR062"
 			(at 45.72 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -7975,7 +7975,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR057")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -8114,7 +8114,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c8726ca-e289-473f-987b-bfa021604da0")
-		(property "Reference" "LED8"
+		(property "Reference" "LED12"
 			(at 97.79 151.1299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8217,7 +8217,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED8")
+					(reference "LED12")
 					(unit 1)
 				)
 			)
@@ -8235,7 +8235,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d5c9d25-46cd-499b-850f-dd7a85c3db30")
-		(property "Reference" "C36"
+		(property "Reference" "C34"
 			(at 119.38 170.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8299,7 +8299,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C36")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -8437,7 +8437,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62338f84-2a5c-4a07-989d-97cc2391f046")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR070"
 			(at 101.6 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8497,7 +8497,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR076")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -8636,7 +8636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65018dbf-b14d-4daf-997c-0f6167f2216f")
-		(property "Reference" "C55"
+		(property "Reference" "C47"
 			(at 184.15 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8700,7 +8700,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C55")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -8718,7 +8718,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65c41a1d-d0d5-4e6d-a970-91fba4ec362a")
-		(property "Reference" "C34"
+		(property "Reference" "C22"
 			(at 105.41 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8782,7 +8782,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C34")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -8799,7 +8799,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66aaf71d-5d4a-4f77-b872-f81115215e12")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR097"
 			(at 236.22 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8859,7 +8859,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR086")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -8877,7 +8877,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c1c7665-ad4c-47f9-93f0-b887d7d27dec")
-		(property "Reference" "C33"
+		(property "Reference" "C23"
 			(at 105.41 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8941,7 +8941,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C33")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -8958,7 +8958,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c3f9d07-38ec-4f03-b542-b5e2d4af3297")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR087"
 			(at 166.37 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -9018,7 +9018,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR084")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -9035,7 +9035,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d3e162f-82b2-4df9-9d90-fdb2526a2dbb")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR085"
 			(at 166.37 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -9095,7 +9095,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR082")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -9112,7 +9112,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "70bde3fb-22f9-4e55-b503-a64fa3f558f2")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR084"
 			(at 166.37 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9172,7 +9172,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR081")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -9190,7 +9190,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "710ed0c8-9b89-47cc-b1a5-deee59bb4328")
-		(property "Reference" "U44"
+		(property "Reference" "U8"
 			(at 45.72 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9294,7 +9294,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "U44")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -9312,7 +9312,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72ece0ed-7b2a-453c-a219-7314a73b92fe")
-		(property "Reference" "C54"
+		(property "Reference" "C46"
 			(at 184.15 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9376,7 +9376,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C54")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -9393,7 +9393,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74eaf1ef-21e0-42a4-9f3e-c58f4da6e167")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR071"
 			(at 101.6 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -9453,7 +9453,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR077")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -9591,7 +9591,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83aee13e-697b-4704-9391-5d908f3cf0b9")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR083"
 			(at 166.37 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -9651,7 +9651,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR080")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -9669,7 +9669,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8dbb5e30-e7e3-49fe-bb77-22ce3cb72d8b")
-		(property "Reference" "C51"
+		(property "Reference" "C43"
 			(at 182.88 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9733,7 +9733,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C51")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -9751,7 +9751,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9090e531-b1dc-46c0-bdfb-7ecc4ceb46da")
-		(property "Reference" "C26"
+		(property "Reference" "C17"
 			(at 49.53 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9815,7 +9815,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C26")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -9954,7 +9954,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9386f09a-a013-48ec-b7bb-f3e8793ed980")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR063"
 			(at 54.61 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -10014,7 +10014,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR0106")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -10031,7 +10031,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94922468-3902-4c37-b447-7d5665a577c3")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR072"
 			(at 107.95 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -10091,7 +10091,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR0109")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -10108,7 +10108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95e13cb6-579b-46ff-9098-dba8ff3b83c9")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR090"
 			(at 179.07 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10168,7 +10168,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR066")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -10186,7 +10186,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97400b96-74e4-4e5f-9aeb-9d605f3f8eb0")
-		(property "Reference" "C25"
+		(property "Reference" "C16"
 			(at 49.53 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10250,7 +10250,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C25")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -10267,7 +10267,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98036dd1-797c-4151-a5e3-2d70cbc7bd68")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR067"
 			(at 101.6 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -10327,7 +10327,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR073")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -10465,7 +10465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98a17a95-a66d-4390-832e-a5548cd4f4b1")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR094"
 			(at 180.34 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10525,7 +10525,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR070")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -10542,7 +10542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99cee787-a1f4-46c4-888a-5394c8e4e866")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR077"
 			(at 115.57 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -10602,7 +10602,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR060")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -10620,7 +10620,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b5026c4-bf39-4d8f-9299-b65526ca5817")
-		(property "Reference" "LED34"
+		(property "Reference" "LED35"
 			(at 229.87 149.8599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10723,7 +10723,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED34")
+					(reference "LED35")
 					(unit 1)
 				)
 			)
@@ -10740,7 +10740,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bcf39eb-d9e1-4de9-ae21-92025c6df062")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR065"
 			(at 101.6 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -10800,7 +10800,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR071")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -10817,7 +10817,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f7c3b72-5ccc-46d8-9cad-9240d98cf1f4")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR058"
 			(at 45.72 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10877,7 +10877,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR06")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -10895,7 +10895,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a146a0b4-0098-4df6-ab95-e908f99a0bc2")
-		(property "Reference" "LED22"
+		(property "Reference" "LED26"
 			(at 163.83 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10998,7 +10998,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED22")
+					(reference "LED26")
 					(unit 1)
 				)
 			)
@@ -11015,7 +11015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5584f0c-bb43-4d8d-90b8-77622aabbeb3")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR093"
 			(at 180.34 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11075,7 +11075,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR069")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -11093,7 +11093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a64c502a-6ed0-4b43-b347-079d694d721b")
-		(property "Reference" "LED12"
+		(property "Reference" "LED8"
 			(at 97.79 49.5299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11196,7 +11196,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED12")
+					(reference "LED8")
 					(unit 1)
 				)
 			)
@@ -11214,7 +11214,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6f9c86c-1cd0-454f-8e6a-271865fbe240")
-		(property "Reference" "C30"
+		(property "Reference" "C26"
 			(at 105.41 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11278,7 +11278,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C30")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -11416,7 +11416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9b3bebb-0df3-40f6-8176-1d3438a7cf6b")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR086"
 			(at 166.37 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -11476,7 +11476,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR083")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -11493,7 +11493,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af95667f-9fd2-4272-a6c4-2fcab566a948")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR082"
 			(at 166.37 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -11553,7 +11553,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR079")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -11571,7 +11571,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b089fe04-1b15-438b-97d1-fa1aa7a805f6")
-		(property "Reference" "LED25"
+		(property "Reference" "LED23"
 			(at 163.83 74.9299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11674,7 +11674,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED25")
+					(reference "LED23")
 					(unit 1)
 				)
 			)
@@ -11692,7 +11692,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b4820a9f-19bb-455d-bc6c-f4a9bdf24776")
-		(property "Reference" "LED13"
+		(property "Reference" "LED7"
 			(at 97.79 25.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11795,7 +11795,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED13")
+					(reference "LED7")
 					(unit 1)
 				)
 			)
@@ -11813,7 +11813,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b4f91fcb-517b-463d-b419-1afea49422d7")
-		(property "Reference" "LED11"
+		(property "Reference" "LED9"
 			(at 97.79 74.9299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11916,7 +11916,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED11")
+					(reference "LED9")
 					(unit 1)
 				)
 			)
@@ -11934,7 +11934,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7f9d244-0483-4261-bfa8-5cdb7c87d42f")
-		(property "Reference" "C48"
+		(property "Reference" "C36"
 			(at 170.18 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11998,7 +11998,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C48")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -12016,7 +12016,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8b9c3e7-24b7-4c5e-9a44-91743bf72c98")
-		(property "Reference" "C42"
+		(property "Reference" "C28"
 			(at 119.38 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12080,7 +12080,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C42")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -12098,7 +12098,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8dd24f3-0739-42e7-a6b3-48facbb52b30")
-		(property "Reference" "C43"
+		(property "Reference" "C41"
 			(at 170.18 182.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12162,7 +12162,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C43")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -12179,7 +12179,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b991d9f8-6b18-4cbb-b04c-857bccbcea79")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR064"
 			(at 76.2 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -12239,7 +12239,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR0108")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -12257,7 +12257,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbb3c2a7-064f-4538-8b15-7e311004aaa5")
-		(property "Reference" "C58"
+		(property "Reference" "C20"
 			(at 55.88 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12321,7 +12321,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C58")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -12459,7 +12459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be25d1c0-a4d9-4eb6-993b-bce83746b480")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR091"
 			(at 180.34 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -12519,7 +12519,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR067")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -12658,7 +12658,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0752fe0-cdc4-4bb0-8897-2c9ed122b0d4")
-		(property "Reference" "C35"
+		(property "Reference" "C21"
 			(at 105.41 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12722,7 +12722,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C35")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -12740,7 +12740,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c61f34d5-d8f9-4a39-bbe8-478e15f4b302")
-		(property "Reference" "C39"
+		(property "Reference" "C31"
 			(at 119.38 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12804,7 +12804,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C39")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -12822,7 +12822,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6eba81e-c78e-4f39-9051-cdbc884605a4")
-		(property "Reference" "C52"
+		(property "Reference" "C44"
 			(at 184.15 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12886,7 +12886,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C52")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -12903,7 +12903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8c2d73c-735b-41c1-9c17-7924a5f9ea20")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR078"
 			(at 115.57 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12963,7 +12963,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR059")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -12980,7 +12980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9ee2d0a-b08c-4e7f-8c6a-6fda0c4dc7f4")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR098"
 			(at 250.19 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -13040,7 +13040,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR0112")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -13058,7 +13058,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbb14820-9e2b-475b-bf5d-8f94cf007a1e")
-		(property "Reference" "LED35"
+		(property "Reference" "LED34"
 			(at 229.87 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13161,7 +13161,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED35")
+					(reference "LED34")
 					(unit 1)
 				)
 			)
@@ -13178,7 +13178,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc1645c4-73a4-418a-8534-fa7b7e89f15e")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR096"
 			(at 236.22 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -13238,7 +13238,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR085")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -13255,7 +13255,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf054f0a-87da-4a23-ac4f-ec7fe13d3a58")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR079"
 			(at 115.57 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -13315,7 +13315,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR058")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -13332,7 +13332,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d05b273e-f044-4809-9e01-01e4f4755b84")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR076"
 			(at 115.57 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -13392,7 +13392,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR061")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -13409,7 +13409,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d074d55a-0321-496a-bed3-e4861ae4d3ad")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR095"
 			(at 208.28 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -13469,7 +13469,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR0113")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -13487,7 +13487,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6236856-489e-426a-af0c-70ea1d262e20")
-		(property "Reference" "C44"
+		(property "Reference" "C40"
 			(at 170.18 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13551,7 +13551,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C44")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -13568,7 +13568,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d85f2de5-8680-4e0a-9d07-6d0e3d8f5c68")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR080"
 			(at 142.24 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -13628,7 +13628,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR0110")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -13646,7 +13646,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d87c174d-c63f-4b6a-9f8e-7648090a19e1")
-		(property "Reference" "C56"
+		(property "Reference" "C49"
 			(at 240.03 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13710,7 +13710,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C56")
+					(reference "C49")
 					(unit 1)
 				)
 			)
@@ -13727,7 +13727,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8d7430c-38ed-4f72-a088-09e8075d88dd")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR069"
 			(at 101.6 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -13787,7 +13787,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR075")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -13805,7 +13805,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d95f4cfc-5c7c-42d7-a24d-df75ededfd51")
-		(property "Reference" "C47"
+		(property "Reference" "C37"
 			(at 170.18 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13869,7 +13869,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C47")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -14128,7 +14128,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ddfba11d-6cd5-437d-9780-30af2602b0d8")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR074"
 			(at 115.57 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14188,7 +14188,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR063")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -14206,7 +14206,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ddffd36e-4b4e-4d59-9b74-49ed349b8351")
-		(property "Reference" "C49"
+		(property "Reference" "C35"
 			(at 170.18 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14270,7 +14270,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C49")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -14409,7 +14409,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e65ecbee-63be-440c-9162-382f4386117c")
-		(property "Reference" "C32"
+		(property "Reference" "C24"
 			(at 105.41 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14473,7 +14473,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C32")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -14491,7 +14491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e976892b-2f49-438e-9716-e8c82ad200c7")
-		(property "Reference" "C24"
+		(property "Reference" "C15"
 			(at 44.45 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14555,7 +14555,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C24")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -14573,7 +14573,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed35823e-8b88-422f-a73e-9a0c7f971783")
-		(property "Reference" "C41"
+		(property "Reference" "C29"
 			(at 119.38 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14637,7 +14637,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "C41")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -14655,7 +14655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee0ff399-660f-45a2-9c21-4bd1759f0cc0")
-		(property "Reference" "LED9"
+		(property "Reference" "LED11"
 			(at 97.79 125.7299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14758,7 +14758,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "LED9")
+					(reference "LED11")
 					(unit 1)
 				)
 			)
@@ -14775,7 +14775,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eff1eb50-a5ce-4de8-a54f-e126694ff0ec")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR066"
 			(at 101.6 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -14835,7 +14835,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR072")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -14853,7 +14853,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9906041-58ee-4d4f-9a77-af8df3f134bc")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR056"
 			(at 16.51 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -14913,7 +14913,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR0105")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -14930,7 +14930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9ef0bb8-accd-4ce3-a152-f80688f18276")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR068"
 			(at 101.6 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14990,7 +14990,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR074")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -15007,7 +15007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff9b685e-efd5-40fe-9264-bce0327e5726")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR073"
 			(at 115.57 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -15067,7 +15067,7 @@
 		(instances
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/d6a3dc4d-2744-41cf-b8a1-4153ecbef891"
-					(reference "#PWR064")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
