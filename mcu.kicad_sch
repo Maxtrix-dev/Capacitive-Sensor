@@ -1520,8 +1520,16 @@
 		(uuid "cabaa875-6d35-4a2d-8503-b40e0d2a6faf")
 	)
 	(no_connect
+		(at 138.43 101.6)
+		(uuid "13c69915-b1e5-4452-8289-78554a3fc191")
+	)
+	(no_connect
 		(at 90.17 101.6)
 		(uuid "3013941b-7ecf-445d-b5b0-bce1ce2a5b63")
+	)
+	(no_connect
+		(at 138.43 106.68)
+		(uuid "305fe0d1-3910-4034-8b34-ba057bd70782")
 	)
 	(no_connect
 		(at 90.17 99.06)
@@ -1532,8 +1540,20 @@
 		(uuid "372bd652-7d64-4034-9ec7-4ab49fd203b1")
 	)
 	(no_connect
+		(at 118.11 71.12)
+		(uuid "412d4b38-6faf-4615-9f78-2402671c9f72")
+	)
+	(no_connect
+		(at 113.03 71.12)
+		(uuid "4bfb096b-b785-48b6-a2c6-a1e3d3fe1386")
+	)
+	(no_connect
 		(at 90.17 106.68)
 		(uuid "582fc798-ec9d-4a1a-b0e0-59a9c163242d")
+	)
+	(no_connect
+		(at 110.49 71.12)
+		(uuid "5d3071d0-81d6-4356-bd84-4871d6297277")
 	)
 	(no_connect
 		(at 90.17 86.36)
@@ -1542,6 +1562,10 @@
 	(no_connect
 		(at 125.73 71.12)
 		(uuid "72e9a938-ac7c-4df8-aeaf-29938ef68d21")
+	)
+	(no_connect
+		(at 138.43 88.9)
+		(uuid "76609b1c-98f1-46fd-93af-21a0140cefd6")
 	)
 	(no_connect
 		(at 90.17 88.9)
@@ -1556,8 +1580,32 @@
 		(uuid "8abacd73-6587-4bae-9c55-ff5ec57def0b")
 	)
 	(no_connect
+		(at 90.17 111.76)
+		(uuid "8d862475-10d2-4663-9c3f-516485a68098")
+	)
+	(no_connect
 		(at 102.87 71.12)
 		(uuid "8f064f8a-6ed4-4891-bf2b-f0ef59bba0e6")
+	)
+	(no_connect
+		(at 123.19 71.12)
+		(uuid "8fc63bd4-e63f-4817-a1cb-c2aa602b8b17")
+	)
+	(no_connect
+		(at 138.43 109.22)
+		(uuid "a1ed1f42-cde3-42e8-ac58-3e3e86af7791")
+	)
+	(no_connect
+		(at 138.43 104.14)
+		(uuid "bd937e27-788b-4cf9-95c7-ac57199c2f96")
+	)
+	(no_connect
+		(at 90.17 114.3)
+		(uuid "c082064d-5097-4df4-b92a-f2b402b74c58")
+	)
+	(no_connect
+		(at 120.65 71.12)
+		(uuid "d49fd4a6-cdcb-46ab-a606-77593f26b25b")
 	)
 	(no_connect
 		(at 90.17 109.22)
@@ -1955,46 +2003,6 @@
 		)
 		(uuid "451487e1-3702-4c4f-9d9e-dafbd353e819")
 	)
-	(label "Spiral.1"
-		(at 90.17 111.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "49a0630c-38be-4b61-a81e-58449783a37c")
-	)
-	(label "Spiral.12"
-		(at 123.19 71.12 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4a399167-6c75-401a-9fc1-18326fbb9dbd")
-	)
-	(label "Spiral.9"
-		(at 115.57 71.12 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5246dfdb-0c9d-4660-9f9e-2b7094881b4f")
-	)
-	(label "Spiral.7"
-		(at 110.49 71.12 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5b43aa4e-8eec-47eb-9773-7531f1f4e216")
-	)
 	(label "SIGNAL.CHG"
 		(at 246.38 93.98 270)
 		(effects
@@ -2005,16 +2013,6 @@
 		)
 		(uuid "5b461f86-1026-4867-8dfc-fc1e4f276def")
 	)
-	(label "Spiral.11"
-		(at 120.65 71.12 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "62d6a352-21a6-45af-b079-0f9dd2f77719")
-	)
 	(label "SIGNAL.ALRT"
 		(at 107.95 71.12 90)
 		(effects
@@ -2024,26 +2022,6 @@
 			(justify left bottom)
 		)
 		(uuid "68e89308-2a9a-4068-8d5b-c7751c54d649")
-	)
-	(label "Spiral.8"
-		(at 113.03 71.12 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "74bb3f18-ee66-4527-9e03-bf143691b6a3")
-	)
-	(label "Spiral.2"
-		(at 138.43 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "797570eb-3397-43a9-a25c-367e76d7b5b6")
 	)
 	(label "MCU_LED.EN"
 		(at 90.17 93.98 180)
@@ -2064,16 +2042,6 @@
 			(justify left bottom)
 		)
 		(uuid "85cce87c-805d-4625-bde1-947dfda2252e")
-	)
-	(label "Spiral.4"
-		(at 138.43 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "89ab6756-7bd8-4f95-814e-6c93bc362ac8")
 	)
 	(label "RESET"
 		(at 138.43 111.76 0)
@@ -2105,6 +2073,16 @@
 		)
 		(uuid "9f09b3a4-029e-414d-bd39-a0ed47596f05")
 	)
+	(label "Spiral.C"
+		(at 115.57 71.12 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a221ea33-f406-43b2-9426-e070b1aedde1")
+	)
 	(label "SIGNAL.PGOOD"
 		(at 138.43 96.52 0)
 		(effects
@@ -2125,16 +2103,6 @@
 		)
 		(uuid "b4c7cf6c-4e88-4e8b-941c-2089bcde51c6")
 	)
-	(label "Spiral.10"
-		(at 118.11 71.12 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bc3d1b23-75bb-4ef0-9d31-0651bd01549b")
-	)
 	(label "SIGNAL.CHG"
 		(at 138.43 99.06 0)
 		(effects
@@ -2145,16 +2113,6 @@
 		)
 		(uuid "c9af36de-2210-48fa-8bb3-54b3e1c73b9c")
 	)
-	(label "Spiral.5"
-		(at 138.43 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cf712ee6-6f0b-414e-9c47-b80f4495ae79")
-	)
 	(label "SIGNAL.DP"
 		(at 138.43 83.82 0)
 		(effects
@@ -2164,36 +2122,6 @@
 			(justify left bottom)
 		)
 		(uuid "e8fdcc62-65ff-43f9-b6ca-a466a840ad4b")
-	)
-	(label "Spiral.C"
-		(at 90.17 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "edb99a2d-20a9-431b-82b5-beec6766e880")
-	)
-	(label "Spiral.6"
-		(at 138.43 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "efbc8514-9b4f-4c9c-abd9-b7fe121be016")
-	)
-	(label "Spiral.3"
-		(at 138.43 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f34e6ddf-b0cd-4798-afe4-86126b5d710f")
 	)
 	(hierarchical_label "SIGNAL{SIGNAL}"
 		(shape input)

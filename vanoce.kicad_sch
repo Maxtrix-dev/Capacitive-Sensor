@@ -1383,6 +1383,52 @@
 		)
 	)
 	(sheet
+		(at 67.31 133.35)
+		(size 43.18 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d6a3dc4d-2744-41cf-b8a1-4153ecbef891")
+		(property "Sheetname" "LED_complete"
+			(at 67.31 132.6384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" ".kicad_sch"
+			(at 67.31 159.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "vanoce"
+				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 219.71 83.82)
 		(size 50.8 44.45)
 		(exclude_from_sim no)
