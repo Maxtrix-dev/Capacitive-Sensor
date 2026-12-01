@@ -675,7 +675,9 @@
       "TOUCH": [
         "LEDC",
         "TOUCH",
-        "ADC1"
+        "ADC1",
+        "SHIELD",
+        "ENABLE"
       ]
     },
     "connection_grid_size": 50.0,
@@ -718,7 +720,7 @@
         "uuid": "98719f60-37ed-4a80-8090-07b2bfe138cb"
       }
     ],
-    "used_designators": "#FLG1-6,#PWR1-148,C1-60,D1-4,F1,J1-3,JP1,L1-2,LED1-36,Q1,R1-45,SW1-2,TS1-2,U1-46",
+    "used_designators": "#FLG1-6,#PWR1-148,C1-60,D1-4,F1,J1-3,JP1-2,L1-2,LED1-36,Q1,R1-45,SW1-2,TS1-2,U1-46",
     "variants": []
   },
   "sheets": [

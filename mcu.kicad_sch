@@ -1540,16 +1540,8 @@
 		(uuid "372bd652-7d64-4034-9ec7-4ab49fd203b1")
 	)
 	(no_connect
-		(at 118.11 71.12)
-		(uuid "412d4b38-6faf-4615-9f78-2402671c9f72")
-	)
-	(no_connect
 		(at 90.17 106.68)
 		(uuid "582fc798-ec9d-4a1a-b0e0-59a9c163242d")
-	)
-	(no_connect
-		(at 110.49 71.12)
-		(uuid "5d3071d0-81d6-4356-bd84-4871d6297277")
 	)
 	(no_connect
 		(at 90.17 86.36)
@@ -2015,6 +2007,16 @@
 		)
 		(uuid "68e89308-2a9a-4068-8d5b-c7751c54d649")
 	)
+	(label "Touch.SHIELD"
+		(at 110.49 71.12 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "776af14a-619f-447e-b323-237e0e1b6e93")
+	)
 	(label "MCU_I2C.SDA"
 		(at 138.43 93.98 0)
 		(effects
@@ -2104,6 +2106,16 @@
 			(justify left bottom)
 		)
 		(uuid "e0cfe958-1943-412d-ae54-88c27f77bc7d")
+	)
+	(label "Touch.ENABLE"
+		(at 118.11 71.12 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e77d166d-7cc4-4545-9e59-9f2ed1bb1650")
 	)
 	(label "SIGNAL.DP"
 		(at 138.43 83.82 0)
