@@ -1448,18 +1448,6 @@
 		(uuid "9007a289-2ce3-4719-8f4e-0852151c9495")
 	)
 	(rectangle
-		(start 242.57 110.49)
-		(end 281.94 133.35)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d5a8fb4b-1843-453d-a656-b97d38dc796f")
-	)
-	(rectangle
 		(start 238.76 78.74)
 		(end 281.94 109.22)
 		(stroke
@@ -1747,16 +1735,6 @@
 		)
 		(uuid "3c055959-d150-4b5d-863e-85434d6996c5")
 	)
-	(bus
-		(pts
-			(xy 262.89 121.92) (xy 266.7 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4403b76d-ae8e-4404-bd32-f513b160996f")
-	)
 	(wire
 		(pts
 			(xy 68.58 184.15) (xy 68.58 180.34)
@@ -2017,16 +1995,6 @@
 		)
 		(uuid "35077d37-04a5-49b5-b53e-b85c0eb0de7e")
 	)
-	(label "MCU_LED.EN"
-		(at 255.27 118.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "451487e1-3702-4c4f-9d9e-dafbd353e819")
-	)
 	(label "SIGNAL.CHG"
 		(at 246.38 93.98 270)
 		(effects
@@ -2188,17 +2156,6 @@
 			(justify left)
 		)
 		(uuid "1476db81-33fd-4a7e-a9d9-325326728504")
-	)
-	(hierarchical_label "MCU_LED{EN}"
-		(shape input)
-		(at 266.7 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4da281bd-b9c7-4765-a407-d624f4fc5d2b")
 	)
 	(hierarchical_label "LED_CTRL{LED_CTRL}"
 		(shape input)
@@ -2708,84 +2665,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 255.27 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "40ee5fe0-0ca1-4062-8ff2-e9a062dd2388")
-		(property "Reference" "#PWR054"
-			(at 255.27 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 255.27 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 255.27 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 255.27 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1aeda27-896d-494e-ba82-0f9bab53cf2b")
-		)
-		(instances
-			(project "vanoce"
-				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/ef23a1b0-316e-4a06-9149-0345e3f224e9"
-					(reference "#PWR054")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 238.76 146.05 0)
 		(unit 1)
@@ -3098,88 +2977,6 @@
 			(project "vanoce"
 				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/ef23a1b0-316e-4a06-9149-0345e3f224e9"
 					(reference "#PWR050")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 255.27 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "66c3a37f-3dd9-4c78-a0df-1ff8e21d1f7d")
-		(property "Reference" "R21"
-			(at 257.81 120.6499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 257.81 123.1899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 253.492 121.92 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 255.27 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5280f467-0626-44fa-82f6-93938821c87b")
-		)
-		(pin "2"
-			(uuid "0408280a-f4dd-4496-b6aa-e6cd656bc179")
-		)
-		(instances
-			(project "vanoce"
-				(path "/98719f60-37ed-4a80-8090-07b2bfe138cb/ef23a1b0-316e-4a06-9149-0345e3f224e9"
-					(reference "R21")
 					(unit 1)
 				)
 			)

@@ -263,12 +263,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "pin_not_driven|444500|342900|48a1a229-5041-4f7c-8ab9-f14552db9888|00000000-0000-0000-0000-000000000000|/98719f60-37ed-4a80-8090-07b2bfe138cb/7b4aa72f-67b5-4baf-8b89-244ab9da205f|/98719f60-37ed-4a80-8090-07b2bfe138cb/7b4aa72f-67b5-4baf-8b89-244ab9da205f|",
-        ""
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -740,20 +735,8 @@
       "MCU"
     ],
     [
-      "7b4aa72f-67b5-4baf-8b89-244ab9da205f",
-      "LED_1"
-    ],
-    [
       "c2ee5595-c68f-4260-8fab-eeeade00b355",
       "Capacitive Touch"
-    ],
-    [
-      "b3a6945d-5eaf-4fbb-925f-317395fe49da",
-      "LED_2"
-    ],
-    [
-      "8389e334-74f2-44eb-bfee-666671eb8b57",
-      "LED_3"
     ],
     [
       "d6a3dc4d-2744-41cf-b8a1-4153ecbef891",
