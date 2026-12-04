@@ -3743,11 +3743,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "06cc47f9-ba71-4d53-bf94-5c9ef9f7617e")
-		(at 58.632144 128.835 180)
+		(at 159.15 56.5 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C20"
-			(at 0 1.43 0)
+			(at 0 0 90)
 			(layer "B.SilkS")
 			(uuid "40d7c515-5967-40f0-a2ce-c18b7aa931ea")
 			(effects
@@ -3759,7 +3759,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 0 -1.43 0)
+			(at 1.2875 1 0)
 			(layer "B.Fab")
 			(uuid "474f00d1-c2c8-40d8-821c-2f3baf49a9e2")
 			(effects
@@ -6547,11 +6547,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "27fa8773-335b-4632-b23f-f8050b4cffdb")
-		(at 58.632144 121.305 180)
+		(at 177.1375 64.2 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C17"
-			(at 0 1.43 0)
+			(at 0 0 90)
 			(layer "B.SilkS")
 			(uuid "704d82e0-a332-4587-ae2e-303b9c094f7a")
 			(effects
@@ -6563,7 +6563,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 -1.43 0)
+			(at 1.132144 1.005 0)
 			(layer "B.Fab")
 			(uuid "f6c64e24-9f79-4e7c-be45-c2a37ed226b9")
 			(effects
@@ -14687,11 +14687,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "83527985-030c-40b7-ad0d-cd981f743756")
-		(at 58.632144 116.285 180)
+		(at 159.1375 58.6 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C15"
-			(at 0 1.43 0)
+			(at 0 0 90)
 			(layer "B.SilkS")
 			(uuid "14e4799c-3f76-49b7-a360-c760a0e29e58")
 			(effects
@@ -14703,7 +14703,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 -1.43 0)
+			(at 1.1375 1 0)
 			(layer "B.Fab")
 			(uuid "7c8e62f5-7b28-41d0-bc67-b80f579869a4")
 			(effects
@@ -20387,11 +20387,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "afba04c2-9d6f-4df0-b79f-738b8c964c1f")
-		(at 58.632144 123.815 180)
+		(at 182.5875 69 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C18"
-			(at 0 1.43 0)
+			(at 0 0 90)
 			(layer "B.SilkS")
 			(uuid "74e6e47d-1c8b-40e9-b369-5e484d6722be")
 			(effects
@@ -20403,7 +20403,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 -1.43 0)
+			(at 1.132144 0.965 0)
 			(layer "B.Fab")
 			(uuid "6912a2ce-0211-4d4c-a526-c23f840aba1c")
 			(effects
@@ -21479,11 +21479,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "ba1d0ab7-7274-46ea-b2e0-6d8bfd959e2a")
-		(at 58.632144 118.795 180)
+		(at 169.5 60.4 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C16"
-			(at 0 1.43 0)
+			(at 0 0 90)
 			(layer "B.SilkS")
 			(uuid "c95c3ad8-4c6b-4ac7-b2d5-021e9ebe5be1")
 			(effects
@@ -21495,7 +21495,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 -1.43 0)
+			(at 1.132144 0.945 0)
 			(layer "B.Fab")
 			(uuid "7e9160a9-16a9-4b8a-ab68-13fcda1c1e71")
 			(effects
